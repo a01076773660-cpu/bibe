@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "회의 타이머",
+  "short_name": "회의타이머",
+  "description": "회의 진행 시간과 발표 시간을 간편하게 관리하는 타이머",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#e5edff",
+  "theme_color": "#1059c8",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
